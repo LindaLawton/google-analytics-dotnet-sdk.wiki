@@ -12,3 +12,8 @@ You can set these values as well if you choose, by using the following line of c
     var trackerMobile = TrackerBuilder.BuildMobileTracker(webPropertyId , "My awsom app","1.0.0", "Daimto.analytics.app");
 
 _Please remember to set your own web property id and not use the one i have set here._
+
+
+## Tip
+
+If you are having issues creating a mobile site on Google Analytics without adding Firebase.  The trick is to create a web one first.  Then after you have created a web one you can go in and add an additional property this time you will be allowed to choose a mobile one without being required to go though Firebase.    
