@@ -8,3 +8,7 @@
 * [[PageView]]
 * [[ScreenView]]
 * [[Event]]
+
+## Change log
+
+[[Change log]]
