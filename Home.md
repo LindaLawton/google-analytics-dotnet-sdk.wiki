@@ -1,3 +1,5 @@
+![alt text](https://github.com/LindaLawton/google-analytics-dotnet-sdk/blob/master/images/analyticsicon.png "Google analytics .Net Tracker")
+
 # Google Analytics SDK for .Net
 
 The Google Analytics SDK is designed makes it easy to connect .net Applications to Google Analytics.
